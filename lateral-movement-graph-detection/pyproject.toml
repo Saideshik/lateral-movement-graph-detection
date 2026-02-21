@@ -1,0 +1,8 @@
+[project]
+name = "lateral-movement-graph-detection"
+version = "0.1.0"
+description = "Graph-based lateral movement detection using NetworkX"
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 100
